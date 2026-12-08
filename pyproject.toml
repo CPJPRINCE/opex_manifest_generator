@@ -23,7 +23,7 @@ dependencies=["auto_reference_generator","pandas","openpyxl","lxml","tqdm"]
 
 [project.optional-dependencies]
 addex = ["odfpy"]
-dev = ["pytest>=7.0"]
+dev = ["pytest>=9.2.0"]
 
 [project.urls]
 Homepage = "https://github.com/CPJPRINCE/opex_manifest_generator"
